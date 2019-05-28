@@ -6,6 +6,6 @@ RJ_MatID is a Python tool for 3dsMax for creating and baking Material ID, This t
 
 [**Installation Guide**](https://github.com/RyanDanielJackson/-3dsMax-Python-Material-ID-Tool/wiki/Installation)
 
-[**How to use the tool**](https://github.com/RyanDanielJackson/-3dsMax-Python-Material-ID-Tool/wiki/Running-The-Tool)
+[**How to use the tool**](https://github.com/RyanDanielJackson/-3dsMax-RJ_MatID/wiki/Using-The-Tool)
 
 Please send any feedback or suggestions to rdjdev@gmail.com
