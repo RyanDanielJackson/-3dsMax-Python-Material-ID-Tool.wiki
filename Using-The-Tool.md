@@ -41,8 +41,30 @@ The baking window is where you can bake out an ID map in your chosen file size a
 
 **File Format** This dropdown allows you to set the file format for the Baked Map
 
-**Export Path ** This text field allows you to input the filepath to export the tecture to alternatively you can click the **...** button next to it to open a file browser and select the folder yourself. 
+**Export Path** This text field allows you to input the filepath to export the tecture to alternatively you can click the **...** button next to it to open a file browser and select the folder yourself. 
 
+**Bake Texture** This will bake a color ID map using the file format and texture size to the export path supplied.
 
 
 # Settings
+
+The settings window is where you can create the default settings for the tool. These are saved as a .json file and can be located at:  `C:\Autodesk\3ds Max 2019\scripts` this means if you have settings that you use often you can save them as defaults in the tool
+
+**Default texture size** this sets the default texture size that the tool will set when it is opened
+**Default texture format** this sets the default texture format that the tool will set when it is opened
+
+**Color Buttons** these work in the same way as they do in the **Set material color mode** in the Material ID Window. when you click on them a color dialog opens allowing you to set the colour. you can create more buttons by clicking the + button or remove buttons by clicking the - button. 
+
+**Save Defaults** this will overwrite the defaults file in the scripts folder with whatever settings you have in the settings window window 
+
+**Note: for the buttons to show up in the Material ID window you will need to restart the tool.** 
+
+**Restore Original Defaults** This button restores the tool to its inital deployment state and overwrites any user determined settings. This basically creates a fresh settings file for the tool
+
+
+### Final Note:
+
+If you have any feedback or suggestions for the tool please send them to me via email at: rdjdev@gmail.com 
+
+thanks! 
+
