@@ -1,14 +1,11 @@
 Welcome to the RJ Material ID Tool wiki!
 
-Thankyou for downloading my tool!
+This tool is for creating and baking Material ID, This tool allows you to dynamically create and remove material IDs as well as set there colour. You can also save your default settings so that when you load the tool again you haven't lost your settings. 
 
- Navigate the wiki with the selections below:
+**Note: This tool only works with 3dsMax 2017 and above!**
 
-1. [Installation](https://github.com/RyanDanielJackson/-3dsMax-Python-Material-ID-Tool/wiki/Installation)
-2. Running The Tool
-3. Material ID Window
-4. Bake Window
-5. Settings
+[**Installation Guide**](https://github.com/RyanDanielJackson/-3dsMax-Python-Material-ID-Tool/wiki/Installation)
 
+[**How to use the tool**](https://github.com/RyanDanielJackson/-3dsMax-Python-Material-ID-Tool/wiki/Running-The-Tool)
 
 Please send any feedback or suggestions to rdjdev@gmail.com
